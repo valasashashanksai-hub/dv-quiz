@@ -1,0 +1,20 @@
+[
+  {
+    "level": "beginner",
+    "q": "Which block executes only once at time 0?",
+    "options": ["always", "initial", "task", "function"],
+    "answer": "initial"
+  },
+  {
+    "level": "intermediate",
+    "q": "Which UVM component generates transactions?",
+    "options": ["monitor", "driver", "sequencer", "scoreboard"],
+    "answer": "sequencer"
+  },
+  {
+    "level": "advanced",
+    "q": "Which UVM phase is used to connect TLM ports?",
+    "options": ["build", "connect", "run", "extract"],
+    "answer": "connect"
+  }
+]
